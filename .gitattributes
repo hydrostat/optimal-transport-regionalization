@@ -1,0 +1,11 @@
+# Normalize text files to LF
+* text=auto
+
+# Scientific code, data and documentation
+*.R text eol=lf
+*.csv text eol=lf
+*.md text eol=lf
+*.cff text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+LICENSE text eol=lf

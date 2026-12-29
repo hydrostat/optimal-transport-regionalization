@@ -1,0 +1,15 @@
+"scenario","config","attempted","eligible","finite_lower","finite_upper","target_min_outside","target_max_outside","target_support_unknown","w2_excluded","donor_xi","donor_n_ams"
+"I","HW-W0",25,25,25,0,0,0,0,0,NA,NA
+"I","OTS-W0",25,25,0,0,0,0,0,0,NA,NA
+"I","OTSR-W0",25,25,0,0,0,0,0,0,NA,NA
+"I","HW-W1",25,25,23,2,0,0,0,0,NA,NA
+"I","OTS-W1",25,25,0,0,0,0,0,0,NA,NA
+"I","OTSR-W1",25,25,0,0,0,0,0,0,NA,NA
+"I","HW-R",17,17,14,3,0,0,0,0,NA,NA
+"II","HW-W0",90,90,89,1,0,0,0,0,NA,NA
+"II","OTS-W0",90,1,0,0,0,0,0,89,0.50700456808387295,80
+"II","OTSR-W0",90,90,0,0,0,0,0,0,NA,NA
+"II","HW-W1",90,90,49,41,0,0,0,0,NA,NA
+"II","OTS-W1",90,1,0,0,0,0,0,89,0.50700456808387295,80
+"II","OTSR-W1",90,90,0,0,0,0,0,0,NA,NA
+"II","HW-R",82,82,72,10,2,2,0,0,NA,NA

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the estimators or analyses. Credit data and scientific results separately as described in DATA_LICENSE.md."
+type: software
+title: "Optimal Transport Regionalization"
+authors:
+  - family-names: "Fernandes"
+    given-names: "Wilson dos Santos"
+license: MIT
+repository-code: "https://github.com/hydrostat/optimal-transport-regionalization"
+abstract: "R implementations of regional flood growth curves using regional L-moments and Wasserstein barycenters, with synthetic experiments, processed Rio Grande do Sul inputs, archived results and regional reanalysis scripts."
+keywords:
+  - "regional flood frequency analysis"
+  - "ungauged sites"
+  - "Wasserstein barycenters"
+  - "L-moments"

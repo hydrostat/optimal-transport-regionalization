@@ -1,0 +1,13 @@
+# Generated exhibits, reruns and simulation blocks
+/output/
+
+# Local R sessions and editor state
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+.Rprofile
+Rplots.pdf
+.DS_Store
+Thumbs.db
